@@ -20,12 +20,12 @@
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Connect With Me 
 
 Stay updated on this project and my other research spanning AI, DIY hardware, and spiritual tech:
-* **Instagram**: [@rahuldeo2047](https://instagram.com/rahuldeo2047) | [@rahuldeo2050](https://instagram.com/rahuldeo2050) | [@technology.spiritual](https://instagram.com/technology.spiritual) | [@tech.biohacking](https://instagram.com/tech.biohacking)
-* **YouTube**: [RahulDeo2147](https://www.youtube.com/@RahulDeo2147) | [RahulDeo2047](https://www.youtube.com/@rahuldeo2047) | [RahulDeo2050](https://www.youtube.com/@rahuldeo2050)
-
+* Instagram: [@rahuldeo2047](https://www.instagram.com/rahuldeo2047) | [@rahuldeo2050](https://www.instagram.com/rahuldeo2050) | [@technology.spiritual](https://www.instagram.com/technology.spiritual) | [@tech.biohacking](https://www.instagram.com/tech.biohacking)
+* YouTube: [RahulDeo2147](https://www.youtube.com/@RahulDeo2147?sub_confirmation=1) | [RahulDeo2047](https://www.youtube.com/@rahuldeo2047?sub_confirmation=1) | [RahulDeo2050](https://www.youtube.com/@rahuldeo2050?sub_confirmation=1)
+* Support My Work: [Gumroad](https://rahuldeo.gumroad.com/subscribe) | [Ko-fi](https://ko-fi.com/rahuldeo)
 ---
 
 ## Backstory
